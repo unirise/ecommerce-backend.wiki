@@ -35,6 +35,22 @@ This ensures transparency, accessibility, and efficient stock management.
 
 ---
 
+# Transparency
+
+The current process is that schools purchase the raw materials, and students create the products during their day care activities.  
+When these products are sold:  
+
+- The **raw material cost** is deducted.  
+- The remaining amount is either:  
+  - Paid directly to the student, or  
+  - Used to cover **boarding and food expenses** if the student is availing hostel facilities.  
+
+Our system aims to make this transparent by **displaying clear percentages** of how much from each purchase goes directly to the team of students who worked on the product.  
+This ensures buyers understand the **direct social impact** of their purchase and fosters greater trust and accountability.
+
+
+---
+
 # Open Source
 
 The project is **open-sourced under the MIT license**, enabling:  
